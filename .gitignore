@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EDA-проект: датасет в репозиторий не кладём
+eda-project/*.csv
